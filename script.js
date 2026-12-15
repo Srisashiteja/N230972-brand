@@ -106,4 +106,4 @@ if (backToTop) {
   });
 }
 
-console.log("StepUp Dance Studio Website Loaded Successfully!");
+console.log("Sashi Dance Studio Website Loaded Successfully!");
