@@ -35,7 +35,7 @@ const danceServices = [
   { name: "Dance Workshop", price: "₹1000" }
 ];
 
-const productContainer = document.getElementById("products");
+const productContainer = document.getElementById("product-list");
 
 if (productContainer) {
   danceServices.forEach(function (service) {
