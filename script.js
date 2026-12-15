@@ -4,11 +4,11 @@ if (greeting) {
   const hour = new Date().getHours();
 
   if (hour < 12) {
-    greeting.textContent = "Good Morning! Welcome to StepUp Dance Studio";
+    greeting.textContent = "Good Morning! Welcome to Sashi Dance Studio";
   } else if (hour < 17) {
-    greeting.textContent = "Good Afternoon! Welcome to StepUp Dance Studio";
+    greeting.textContent = "Good Afternoon! Welcome to Sashi Dance Studio";
   } else {
-    greeting.textContent = "Good Evening! Welcome to StepUp Dance Studio";
+    greeting.textContent = "Good Evening! Welcome to Sashi Dance Studio";
   }
 }
 
