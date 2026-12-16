@@ -1,0 +1,187 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #42243b;
+    color: white;
+    padding: 18px 5%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h2 {
+    color: #ffd6e7;
+}
+
+.nav-links {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #ffb6d5;
+}
+
+button, .btn {
+    background: #d94f91;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #f8c8dc, #e8c5ed);
+}
+
+.hero h1 {
+    font-size: 38px;
+    color: #42243b;
+}
+
+.hero p {
+    margin: 15px 0 25px;
+}
+
+section {
+    padding: 45px 7%;
+}
+
+section h2 {
+    color: #a13c72;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+section h3 {
+    margin: 15px 0 10px;
+}
+
+ul, ol {
+    margin: 15px 35px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #d8b7c8;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #713b62;
+    color: white;
+}
+
+caption {
+    font-weight: bold;
+    padding: 12px;
+}
+
+#media {
+    background: #fce8f1;
+}
+
+#dance-audio, #dance-video, #location {
+    background: white;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 900px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+audio, video {
+    width: 100%;
+    margin-top: 12px;
+}
+
+iframe {
+    border: 0;
+    border-radius: 10px;
+}
+
+form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #c9a7b8;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+footer {
+    background: #42243b;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+footer a {
+    color: #ffd6e7;
+}
+
+#backToTop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    border-radius: 50%;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    section {
+        padding: 30px 5%;
+    }
+  }
+  
